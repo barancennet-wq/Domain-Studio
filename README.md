@@ -16,7 +16,11 @@ Domain Studio is intended to make directory infrastructure easier to review befo
 
 ## Current public preview
 
-This repository contains documentation and an original **fictional evidence example**, not the private production-oriented tool. Full source publication requires a dedicated confidentiality, license/provenance and security review. No installer or supported runtime release is offered. Windows acceptance remains separate.
+This repository contains documentation, fictional examples and an original standalone offline validator, not the private production-oriented tool. Full source publication requires a dedicated confidentiality, license/provenance and security review. No installer or supported runtime release is offered. Windows acceptance remains separate.
+
+### Run the offline validator
+
+The [source module](domain_readiness.py) assesses the completeness of supplied domain readiness observations without accessing a domain. See [documentation](OFFLINE_VALIDATOR.md), [synthetic input](synthetic.json), and [23 automated tests](test_domain_readiness.py), passed on Linux. It does not authenticate evidence or authorize changes.
 
 ### Synthetic evidence example
 
@@ -46,14 +50,14 @@ The example uses deliberately fictional identifiers and distinguishes observatio
 
 ## Publication and security
 
-Original documents and fictional examples are Apache-2.0. No rights are asserted over omitted software, vendor runtimes or third-party components. Full source release requires a source-rights and dependency-license inventory, a reviewed clean publish tree, secret and confidentiality screening, and reproducible verification. Never disclose actual system data in public issue reports.
+Original source, documents and fictional examples are Apache-2.0. No rights are asserted over omitted software, vendor runtimes or third-party components. Full source release requires a source-rights and dependency-license inventory, a reviewed clean publish tree, secret and confidentiality screening, and reproducible verification. Never disclose actual system data in public issue reports.
 
 ## Deutsch
 
-Domain Studio ist ein Projekt für die strukturierte Verzeichnisdienst- und Infrastrukturdiagnose. Dieses öffentliche Repository enthält Dokumentation und ein fiktives Evidenzbeispiel, keine freigegebene Softwareversion.
+Domain Studio ist ein Projekt für die strukturierte Verzeichnisdienst- und Infrastrukturdiagnose. Dieses öffentliche Repository enthält Dokumentation, fiktive Beispiele und ein eigenständiges Offline-Prüfmodul, nicht das vollständige Programm.
 
 ## Türkçe
 
-Domain Studio, dizin hizmetleri ve altyapı incelemeleri için yapılandırılmış kanıt toplamayı amaçlayan bir projedir. Bu depo yalnızca dokümantasyon ve sentetik örnek içerir; tam yazılımın açık kaynak yayını henüz hazırlanıyor.
+Domain Studio, dizin hizmetleri ve altyapı incelemeleri için yapılandırılmış kanıt toplamayı amaçlayan bir projedir. Bu depo dokümantasyon, sentetik örnek ve bağımsız çevrimdışı doğrulama aracı içerir; tam yazılımın açık kaynak yayını henüz hazırlanıyor.
 
 Maintainer: Baran Cennet. No third-party affiliation is implied.

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "domain": "example.invalid",
+  "controllers": [
+    {
+      "name": "fictional-dc-01.example.invalid",
+      "checks": {
+        "dns": {"status": "pass", "evidence": "Synthetic DNS observation recorded."},
+        "replication": {"status": "pass", "evidence": "Synthetic replication observation recorded."},
+        "fsmo": {"status": "pass", "evidence": "Synthetic role inventory recorded."},
+        "reachability": {"status": "pass", "evidence": "Synthetic connectivity observation recorded."},
+        "time": {"status": "pass", "evidence": "Synthetic time synchronization observation recorded."},
+        "backups": {"status": "pass", "evidence": "Synthetic backup observation recorded."}
+      }
+    },
+    {
+      "name": "fictional-dc-02.example.invalid",
+      "checks": {
+        "dns": {"status": "pass", "evidence": "Synthetic DNS observation recorded."},
+        "replication": {"status": "pass", "evidence": "Synthetic replication observation recorded."},
+        "fsmo": {"status": "pass", "evidence": "Synthetic role inventory recorded."},
+        "reachability": {"status": "pass", "evidence": "Synthetic connectivity observation recorded."},
+        "time": {"status": "pass", "evidence": "Synthetic time synchronization observation recorded."},
+        "backups": {"status": "pass", "evidence": "Synthetic backup observation recorded."}
+      }
+    }
+  ]
+}
